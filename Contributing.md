@@ -32,6 +32,6 @@ Node.js 20+ is required. `npm run website:serve` builds the website and serves i
 
 ## Help with the words
 
-Some keywords are still **provisional**: `যেতিয়ালৈকে` (while), `প্ৰতিটো … মাজত` (for each), `ফাংচন` (function), `ঘূৰাইদিয়া` (return), `আগবাঢ়া` (continue). If you know a more natural Assamese word, or a romanised spelling people really type that we don't accept, [open an issue](https://github.com/d43ash1sh/asomiya/issues/new) with the word, its everyday meaning and an example sentence. See [[Keywords and Built-ins]].
+Some keywords are still **provisional**: `যেতিয়ালৈকে` (while), `প্ৰতিটো … মাজত` (for each), `ফাংচন` (function), `ঘূৰাইদিয়া` (return), `আগবাঢ়া` (continue). If you know a more natural Assamese word, or a romanised spelling people really type that we don't accept, [open an issue](https://github.com/d43ash1sh/asomiya/issues/new) with the word, its everyday meaning and an example sentence. See [[Keywords and Functions]].
 
 Full guide: [CONTRIBUTING.md](https://github.com/d43ash1sh/asomiya/blob/main/CONTRIBUTING.md) · Ways to join: [asomiya.codes/join](https://asomiya.codes/join/)

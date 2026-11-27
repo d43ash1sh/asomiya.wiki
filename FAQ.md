@@ -5,7 +5,7 @@ Yes. It has a lexer, parser and interpreter, variables, conditions, loops, funct
 Assamese speakers learning to program in their own language, teachers, and anyone curious how a programming language works inside.
 
 **I don't have an Assamese keyboard.**
-Write in English letters: `dhora`, `kowa`, `jodi`. Several spellings are accepted for every word. See [[Keywords and Built-ins]].
+Write in English letters: `dhora`, `kowa`, `jodi`. Several spellings are accepted for every word. See [[Keywords and Functions]].
 
 **Is it just English keywords translated into Assamese?**
 No. It doesn't translate to JavaScript or Python under the hood. It handles Assamese text properly (`ক্ষ` is one letter), prints Assamese digits, and explains every error in Assamese.

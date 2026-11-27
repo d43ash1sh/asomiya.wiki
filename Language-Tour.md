@@ -112,7 +112,7 @@ Functions are values: they can be passed around, returned, and they remember the
 
 - Lists are indexed from `০`. Text can be indexed too.
 - Text length counts **whole letters**: `অসমীয়া` is 4 (অ, স, মী, য়া), not 7 code units.
-- `+` joins text with any value. All built-ins: [[Keywords and Built-ins]].
+- `+` joins text with any value. All built-ins: [[Keywords and Functions]].
 
 ## Reading input
 

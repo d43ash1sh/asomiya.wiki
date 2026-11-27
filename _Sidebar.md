@@ -3,7 +3,7 @@
 **Use**
 - [[Getting Started]]
 - [[Language Tour]]
-- [[Keywords and Built-ins]]
+- [[Keywords and Functions]]
 - [[Error Codes]]
 
 **Tools**

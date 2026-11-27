@@ -40,7 +40,7 @@ Both are the same program. Keywords, built-in functions, numbers (`১০ + ২�
 | Try it in 30 seconds, no install | [Playground](https://asomiya.codes/playground/) |
 | Install it and run my first program | [[Getting Started]] |
 | Learn the whole language quickly | [[Language Tour]] |
-| Look up a keyword or built-in | [[Keywords and Built-ins]] |
+| Look up a keyword or built-in | [[Keywords and Functions]] |
 | Understand an error like `R001` | [[Error Codes]] |
 | Code in VS Code, Cursor or VSCodium | [[VS Code Extension]] |
 | Let Claude, ChatGPT or Copilot write Asomiya | [[AI Assistants]] |
